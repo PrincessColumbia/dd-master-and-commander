@@ -1,0 +1,43 @@
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Obsidian workspace files (personal, not shared)
+.obsidian/workspace
+.obsidian/workspace.json
+.obsidian/workspaces.json
+
+# Obsidian cache
+.obsidian/cache
+
+# Keep Obsidian config that should be shared
+!.obsidian/app.json
+!.obsidian/appearance.json
+!.obsidian/core-plugins.json
+!.obsidian/community-plugins.json
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Draft/work in progress files
+drafts/
+wip/
+*_DRAFT.*
+*_WIP.*
+
+# Personal notes not for repo
+personal/
+private/
+
+# Temp files
+*.tmp
+*.temp
