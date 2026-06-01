@@ -32,7 +32,7 @@ This game is being built as a deliberate alternative to the current state of mob
 
 ## The Setting
 
-The Dragon's Daughter universe (internally designated CoE-NT-005) spans thousands of years of galactic history. The game covers three distinct eras, each with its own server pool, faction map, and story mission structure:
+The Dragon's Daughter universe spans thousands of years of galactic history. The game covers three distinct eras, each with its own server pool, faction map, and story mission structure:
 
 **The Colonial Era** -- Earth has just cracked FTL travel and stumbled into a galaxy that has been spacefaring for centuries without them. The Crotuck Empire finds the new Terran Federation amusing. The Lantru Conclave finds them irrelevant. The Swarm are watching from the dark and saying nothing. The seed stations humanity accidentally scattered across the galaxy are now your problem -- and your opportunity.
 
@@ -124,7 +124,7 @@ The following are in progress or pending:
 
 ## About the IP
 
-Dragon's Daughter: Master and Commander is set in the Dragon's Daughter universe, part of the *Code of Ethics* multimedia franchise by PrincessColumbia. The Dragon's Daughter universe (CoE-NT-005) is deliberately structured for maximum creative independence -- it has roots in a wider shared universe but those roots are far enough back in the setting's history to allow the game to stand entirely on its own.
+Dragon's Daughter: Master and Commander is set in the Dragon's Daughter universe, part of the *Code of Ethics* multimedia franchise by PrincessColumbia. The Dragon's Daughter universe is deliberately structured for maximum creative independence -- it has roots in a wider shared universe but those roots are far enough back in the setting's history to allow the game to stand entirely on its own.
 
 The Satask species was co-created with Rose (Succubus of Eyes).
 
